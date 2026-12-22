@@ -1,6 +1,6 @@
 # Hi, I'm Ardi 👋
 
-QA Engineer with 6+ years of experience testing manual and API flows across
+QA Engineer with 6+ years of experience in manual and API testing across
 fintech, healthtech/pharma, and digital services. My core strength is API
 testing with Postman, designing scenarios that go beyond basic functional
 checks, validating business logic, and using SQL to verify data integrity.
