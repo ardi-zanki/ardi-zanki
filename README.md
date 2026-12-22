@@ -7,6 +7,6 @@ checks, validating business logic, and using SQL to verify data integrity.
 
 I'm now bringing that same QA mindset into test automation with
 **[QA Lab](https://github.com/ardi-zanki/qa-lab)**, a small document approval app
-tested with Playwright, Postman, and AI-driven tests.
+tested with Playwright, Postman, and [e2e](https://e2e.com/) for AI-driven tests.
 
 [LinkedIn](https://www.linkedin.com/in/ardizanki/) · [X](https://x.com/ardi_zanki)
