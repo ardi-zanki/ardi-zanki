@@ -3,7 +3,7 @@
 QA Engineer with 6+ years of experience in manual and API testing across
 fintech, healthtech/pharma, and digital services. My core strength is API
 testing with Postman, designing scenarios that go beyond basic functional
-checks, validating business logic, and using SQL to verify data integrity.
+checks, and validating business logic.
 
 I'm now bringing that same QA mindset into test automation with
 **[QA Lab](https://github.com/ardi-zanki/qa-lab)**, a small document approval app
